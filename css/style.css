@@ -7,3 +7,10 @@ h1 {
     font-style: italic;
     font-size: 100px;
 }
+
+p {
+    text-decoration: underline;
+    font-size: 20px;
+    background:  rgb(116, 3, 40);
+    color: white;
+}
