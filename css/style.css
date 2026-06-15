@@ -7,3 +7,16 @@ h1 {
     font-style: italic;
     font-size: 100px;
 }
+
+.card {
+    width: 250px;
+    border: 3px solid rgb(116, 3, 40);
+}
+
+.card img {
+    width: 100%;
+}
+
+.card h2 {
+    color: rgb(228, 30, 96);
+}
