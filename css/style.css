@@ -1,0 +1,9 @@
+body {
+    background: pink;
+    color: rgb(116, 3, 40);
+}
+
+h1 {
+    font-style: italic;
+    font-size: 100px;
+}
